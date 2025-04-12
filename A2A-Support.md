@@ -1,0 +1,4 @@
+- [ ] Tasks as primitive
+- [ ] Push notifications https://google.github.io/A2A/#/documentation?id=push-notifications
+- [ ] Agent challenge requests (https://google.github.io/A2A/#/topics/push_notifications)
+- [ ] General Notification Security 
